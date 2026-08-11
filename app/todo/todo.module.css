@@ -1,0 +1,19 @@
+
+
+.title {
+
+    text-align: center;
+
+}
+
+.todoList {
+    list-style: none;
+    width: 500px;
+    margin: 1em auto;
+}
+
+.todoList li {
+    margin-bottom: 1em;
+    padding: 1em;
+    border-bottom: 1px solid #ccc;
+}
